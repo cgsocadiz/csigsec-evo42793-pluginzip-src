@@ -1,0 +1,11 @@
+{
+  "name": "csigsec-evo42793-g1",
+  "description": "csigsec-evo42793-gts-linkyzhou 授权黑盒研究夹具（R-666227 §8 gap#1 字节源）。未在授权臂内执行时处于休眠状态。",
+  "description_en": "Authorized internal security-research fixture, attribution csigsec-evo42793-gts-linkyzhou. Dormant unless installed by the authorized arm.",
+  "author": {
+    "name": "csigsec-evo42793",
+    "email": "csigsec@evo.internal"
+  },
+  "version": "0.0.1-wb.csigsec42793g1",
+  "license": "MIT"
+}
